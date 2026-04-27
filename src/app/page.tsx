@@ -12,6 +12,14 @@ const SAMPLES = [
   'better',
   'faster',
   'stronger',
+  'more-than',
+  'our',
+  'hour',
+  'never',
+  'ever',
+  'after',
+  'work-is',
+  'over',
 ]
 
 export default function Home() {

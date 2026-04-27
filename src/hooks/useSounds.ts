@@ -4,6 +4,8 @@ import { Howl } from 'howler'
 const SAMPLES = [
   'work-it', 'make-it', 'do-it', 'makes-us',
   'harder', 'better', 'faster', 'stronger',
+  'more-than', 'hour', 'our', 'never',
+  'ever', 'after', 'work-is', 'over',
 ]
 
 export function useSounds() {
